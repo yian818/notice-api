@@ -1,0 +1,18 @@
+{
+  "name": "notification-api",
+  "version": "1.0.0",
+  "description": "消息通知API服务",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.1.2"
+  }
+}
